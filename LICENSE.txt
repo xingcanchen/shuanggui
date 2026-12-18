@@ -1,0 +1,25 @@
+霜轨 · 许可
+
+本仓库发布的《霜轨》Windows 版压缩包，以及仓库里的说明文字和截图，按下面的条款提供：
+
+1. 可以免费下载、游玩，可以录视频、直播。
+2. 不能倒卖这个游戏。
+3. 不能提取或单独分发其中的音效、音乐、模型、贴图等素材（字体按 SIL OFL 1.1，照它的规定使用）。
+4. 第三方素材按各自的许可，包括：虚幻引擎（Epic Games）、虚幻引擎模板里的人体模型和待机动作、MuseScore Studio 的 Muse Sounds、FreePats 的开源录音（CC0）、Sonniss.com GDC 游戏音效包里的录音、思源黑体和思源宋体（SIL Open Font License 1.1）。和上面几条冲突时，以它们各自的许可为准。
+5. 游戏按现状提供，不保证没有问题；因使用本游戏造成的损失，作者不承担责任。
+
+Unreal® 是 Epic Games, Inc. 在美国和其他国家的商标或注册商标。Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+
+Shuanggui (霜轨) · License
+
+The Windows build of Shuanggui published in this repository's Releases, together with the text and screenshots in this repository, is provided on these terms:
+
+1. You may download and play it for free, and you may record videos and stream it.
+2. You may not resell the game.
+3. You may not extract any of its assets, such as sounds, music, models and textures, or redistribute them on their own (the fonts follow the SIL Open Font License 1.1).
+4. Third-party assets remain under their own licenses: Unreal Engine (Epic Games), the Unreal Engine template mannequin and its idle animation, Muse Sounds from MuseScore Studio, FreePats recordings (CC0), recordings from the Sonniss.com GDC game audio bundle, and the Source Han Sans / Source Han Serif fonts (SIL Open Font License 1.1). Where they conflict with the terms above, their own licenses prevail.
+5. The game is provided as is, without warranty of any kind. The author is not liable for any loss arising from its use.
+
+Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
